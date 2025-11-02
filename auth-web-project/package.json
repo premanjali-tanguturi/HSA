@@ -1,0 +1,16 @@
+{
+  "name": "auth-web-project",
+  "version": "1.0.0",
+  "description": "A web application for user authentication with sign-in and signup functionalities.",
+  "main": "src/js/auth.js",
+  "scripts": {
+    "start": "live-server src/pages",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "author": "",
+  "license": "ISC"
+}
